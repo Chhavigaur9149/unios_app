@@ -1,0 +1,74 @@
+.eco {
+  padding: 80px 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f3f1fb, #e4def6);
+}
+
+/* MAIN CARD */
+.eco-card {
+  max-width: 900px;
+  padding: 50px 40px;
+  border-radius: 20px;
+  text-align: center;
+
+  /* GLASS EFFECT */
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(14px);
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+/* HOVER */
+.eco-card:hover {
+  transform: translateY(-6px);
+}
+
+/* HEADING */
+.eco-card h2 {
+  font-size: 32px;
+  color: #4b3c7a;
+  margin-bottom: 25px;
+}
+
+.eco-card span {
+  color: #6a5acd;
+  font-weight: bold;
+}
+
+/* QUOTE TEXT */
+.eco-quote {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #444;
+  font-style: italic;
+  position: relative;
+}
+
+/* QUOTE DECORATION */
+.eco-quote::before {
+  content: "“";
+  font-size: 50px;
+  position: absolute;
+  left: -10px;
+  top: -20px;
+  color: #6a5acd;
+  opacity: 0.3;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .eco-card {
+    padding: 30px 20px;
+  }
+
+  .eco-card h2 {
+    font-size: 26px;
+  }
+
+  .eco-quote {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,60 @@
+
+.form-container {
+  width: 320px;
+  margin: 60px auto;
+  padding: 25px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 12px;
+
+  /* light 3D effect */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.form-container h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Inputs */
+.form-container input,
+.form-container textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+
+  transition: 0.2s;
+}
+
+/* Focus effect */
+.form-container input:focus,
+.form-container textarea:focus {
+  border-color: #00bcd4;
+  box-shadow: 0 0 5px rgba(0, 188, 212, 0.3);
+}
+
+/* Button */
+.form-container button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+
+  background: #00bcd4;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* Button hover */
+.form-container button:hover {
+  background: #0097a7;
+  transform: translateY(-2px);
+}

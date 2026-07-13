@@ -1,0 +1,112 @@
+/* Background */
+.terms-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+/* Glass Card */
+.terms-box {
+  width: 100%;
+  max-width: 900px;
+  padding: 30px;
+  color: #fff;
+
+  /* Glass Effect */
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+
+  color: #fff;
+
+  /* Center everything */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+.terms-box:hover {
+  transform: translateY(-6px) scale(1.01);
+}
+
+/* Title */
+.terms-box h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* Date */
+.date {
+  font-size: 14px;
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+/* Content Wrapper */
+.terms-box p,
+.terms-box ul {
+  max-width: 700px;
+}
+
+/* Headings */
+.terms-box h3 {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+}
+
+/* Paragraph */
+.terms-box p {
+  margin-top: 8px;
+  font-size: 15px;
+  line-height: 1.6;
+  opacity: 0.9;
+  color:black
+}
+
+/* List */
+.terms-box ul {
+  padding-left: 20px;
+}
+
+.terms-box ul li {
+  margin-top: 6px;
+  font-size: 15px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .terms-box {
+    padding: 20px;
+  }
+
+  .terms-box h1 {
+    font-size: 24px;
+  }
+
+  .terms-box h3 {
+    font-size: 18px;
+  }
+
+  .terms-box p,
+  .terms-box ul li {
+    font-size: 14px;
+  }
+}
